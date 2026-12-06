@@ -121,3 +121,6 @@ The Render Blueprint deploys the static planner and a free Node.js API service. 
 The planner's Supplies & installers tab accepts a neighbourhood, PIN code, street address or browser location pin. It provides category-specific Maps links and a starter set of business-published Bengaluru contacts. For live rated results inside HydroLens, enable Places API (New) in a Google Cloud project and set the server-only `GOOGLE_PLACES_API_KEY` in `.env.local` or the Render API environment. Restart the API after changing its environment. Each category lookup requests one page of Places Text Search results. Phone and rating fields may be billed at a higher tier.
 
 The three-page PDF is generated on the device. It includes the selected project location, plan, financial outlook, business-published contacts and local search links. Local search details are held in the session, and live Maps data stays in the directory view.
+
+##Vision
+Every rooftop ha the potential to become a source of water security
